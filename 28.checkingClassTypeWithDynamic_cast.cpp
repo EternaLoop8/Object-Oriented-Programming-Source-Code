@@ -2,6 +2,12 @@
 #include <typeinfo> //for dynamic_cast
 using namespace std;
 
+// dynamic_cast is like checking the label
+// inside a closed box before opening it—it 
+// safely tests whether a parent pointer (person*) 
+// is actually holding a specific child object 
+// (student or professor).
+
 class Base
 {
     virtual void vertFunc() // needed for dynamic cast

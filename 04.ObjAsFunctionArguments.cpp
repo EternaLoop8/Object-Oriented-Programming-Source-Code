@@ -1,6 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+// Encapsulation and Constructor Overloading
+
 class Distance
 {
 private:
@@ -8,7 +10,7 @@ private:
     float inches;
 
 public:
-    // constructoe (no args)
+    // constructor (no args)
     Distance() : feet(0), inches(0.0)
     {
     }
@@ -23,7 +25,7 @@ public:
     {
         cout << "Enter feet: " << endl;
         cin >> feet;
-        cout << "ENter inches: " << endl;
+        cout << "Enter inches: " << endl;
         cin >> inches;
     }
 

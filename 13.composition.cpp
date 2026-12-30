@@ -1,3 +1,8 @@
+/*
+Composition means building a bigger class by putting objects of other classes 
+inside it as member variables—a "has-a" relationship.
+*/
+
 #include <bits/stdc++.h>
 using namespace std;
 

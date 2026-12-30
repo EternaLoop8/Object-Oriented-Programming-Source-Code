@@ -4,6 +4,7 @@ using namespace std;
 class foo
 {
 private:
+    // Static data member (variable) shared by class foo
     static int count;
 
 public:

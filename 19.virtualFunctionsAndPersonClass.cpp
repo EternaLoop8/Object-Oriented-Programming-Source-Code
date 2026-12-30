@@ -93,3 +93,7 @@ int main()
 
     return 0;
 }
+
+// Function Overriding happens here because student and professor inherit from 
+// person and define getData() and isOutstanding() with the exact same
+//  name, return type, and empty parameter list as person's virtual functions.
